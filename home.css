@@ -1,0 +1,258 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: #F7E8DC;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    height: 100px;
+    background-color: #30180E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.logo {
+    color: #F8EDE4;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 45px;
+}
+
+.navbar nav a {
+    color: #F8EDE4;
+    text-decoration: none;
+    font-size: 21px;
+}
+
+.navbar nav a:hover {
+    color: #D0A177;
+}
+
+
+/* Hero Section */
+
+.hero {
+    height: 700px;
+    background-image: url("background.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 5%;
+}
+
+.hero-content {
+    color: #F8EDE4;
+}
+
+.tagline {
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 28px;
+}
+
+.hero h1 i {
+    font-weight: 400;
+}
+
+.subtitle {
+    font-size: 28px;
+    margin-bottom: 45px;
+}
+
+.shop-btn {
+    display: inline-block;
+    color: #F8EDE4;
+    text-decoration: none;
+    border: 1px solid #D0A177;
+    padding: 13px 30px;
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background-color: #F7E8DC;
+    color: #30180E;
+}
+
+
+/* Brand Section */
+
+.brand {
+    height: 420px;
+    background-color: #f1c9a6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 5%;
+}
+
+.brand-heading {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 48px;
+}
+
+.brand-heading span {
+    width: 170px;
+    height: 1px;
+    background-color: #B99A80;
+}
+
+.brand-heading p {
+    letter-spacing: 5px;
+    font-size: 15px;
+    color: #422214;
+}
+
+.brand-text {
+    font-size: 30px;
+    line-height: 1.4;
+    color: #422214;
+}
+
+.signature {
+    font-size: 23px;
+    margin-top: 45px;
+    letter-spacing: 2px;
+    color: #422214;
+}
+
+
+/* Footer */
+
+.footer {
+    min-height: 190px;
+    background-color: #422214;
+    color: #F8EDE4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 5%;
+}
+
+.footer-brand h2 {
+    font-size: 38px;
+    font-weight: 400;
+}
+
+.footer-brand p {
+    font-size: 19px;
+    margin-top: 8px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.footer-links a {
+    color: #F8EDE4;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+.footer-social p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a {
+    color: #F8EDE4;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 80px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .navbar nav {
+        gap: 18px;
+    }
+
+    .navbar nav a {
+        font-size: 17px;
+    }
+
+    .hero {
+        height: 570px;
+        background-position: 60% center;
+        padding-left: 5%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .subtitle {
+        font-size: 22px;
+    }
+
+    .brand {
+        height: auto;
+        min-height: 350px;
+    }
+
+    .brand-heading span {
+        width: 55px;
+    }
+
+    .brand-text {
+        font-size: 21px;
+    }
+
+    .footer {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        width: 100%;
+    }
+
+    .social-icons {
+        flex-wrap: wrap;
+    }
+}
